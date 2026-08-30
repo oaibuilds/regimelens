@@ -14,7 +14,7 @@ Trace latent market regimes from real financial time series, expose the evidence
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=111827)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![HMM](https://img.shields.io/badge/model-GaussianHMM-6D597A)
-![tests](https://img.shields.io/badge/tests-21%20passed-2A9D8F)
+![tests](https://img.shields.io/badge/tests-29%20passed-2A9D8F)
 ![real data](https://img.shields.io/badge/real--data%20validation-5%20assets-1F7A8C)
 
 **FastAPI · React/TypeScript · Gaussian HMM · Markov chains · yfinance · validation diagnostics · Regime Traceback · guarded memo export**
@@ -700,7 +700,7 @@ npm run smoke
 Current verified status:
 
 ```text
-Backend tests: 21 passed
+Backend tests: 29 passed
 Backend smoke test: passed
 Frontend typecheck: passed
 Frontend build: passed
